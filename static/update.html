@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>update table</title>
+</head>
+<body>
+    <center>
+        <div>
+            <h1>Update Todo</h1>
+<form method="post" action="/update">
+ID  : <input type="text" name="id" value="{{.Id}}"><br>
+Title: <input type="text" name="title" value="{{.Title}}"><br>
+Description: <input type="text" name="description" value="{{.Description}}"><br>
+Completed: <input type="checkbox" name="completed" {{if .Completed}}checked{{end}}><br>
+<input type="submit" value="Update">
+</form>
+<a href="/list">Back to List</a>
+
+        </div>
+    </center>
+</body>
+</html>

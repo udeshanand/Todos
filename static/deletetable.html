@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Delete Table</title>
+</head>
+<body>
+    <center>
+        <div>
+            <h2> Warning: This will delete the entire table!</h2>
+
+    <form method="POST" action="/deleteTable" onsubmit="return confirm('Are you sure you want to delete the table? This action cannot be undone!');">
+        <button type="submit">Delete Table</button>
+        <a href="/">Cancel</a>
+    </form>
+        </div>
+    </center>
+</body>
+</html>
